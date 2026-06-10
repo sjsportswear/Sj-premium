@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products | SJ SPORTS Catalog</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-zinc-50 text-zinc-900 font-sans antialiased">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-neutral-950 text-neutral-400 text-xs px-6 py-2 flex justify-between items-center border-b border-neutral-800">
+        <div>GSTIN : 07ABCDE1234F1Z5</div>
+        <div class="flex items-center space-x-4">
+            <a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="hover:text-white"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover:text-white"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="bg-black text-white sticky top-0 z-50 px-6 py-4 flex justify-between items-center border-b border-neutral-900 shadow-xl">
+        <div class="flex flex-col">
+            <div class="text-2xl font-black tracking-tighter text-amber-400 flex items-center space-x-1">
+                <i class="fas fa-bolt mr-1"></i> SJ SPORTS
+            </div>
+            <span class="text-[9px] uppercase tracking-widest text-neutral-400 -mt-1">S.J Premium Sports</span>
+        </div>
+        <nav class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-wider">
+            <a href="index.html" class="hover:text-amber-400 transition pb-1">Home</a>
+            <a href="#" class="hover:text-amber-400 transition pb-1">About Us</a>
+            <a href="products.html" class="text-amber-400 border-b-2 border-amber-400 pb-1">Products</a>
+            <a href="#" class="hover:text-amber-400 transition pb-1">Manufacturing</a>
+            <a href="#" class="hover:text-amber-400 transition pb-1">Why Choose Us</a>
+            <a href="#" class="hover:text-amber-400 transition pb-1">Contact Us</a>
+        </nav>
+        <div>
+            <a href="tel:+919876543210" class="bg-amber-400 text-black px-5 py-2.5 rounded font-black text-xs uppercase tracking-wider hover:bg-amber-300 transition shadow-md flex items-center space-x-2">
+                <i class="fas fa-phone-alt"></i> <span>Call Us Now</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Title & Breadcrumb Banner -->
+    <div class="bg-neutral-900 text-white py-10 px-6 border-b border-neutral-800 text-center">
+        <h1 class="text-3xl font-black uppercase tracking-tight">All Products</h1>
+        <div class="text-[11px] font-bold uppercase tracking-wider text-neutral-400 mt-2">
+            <a href="index.html" class="hover:text-amber-400">Home</a> <i class="fas fa-chevron-right text-[8px] mx-2"></i> <span class="text-amber-400">Products</span>
+        </div>
+    </div>
+
+    <!-- Main Content Body (Sidebar + Product Grid) -->
+    <main class="max-w-7xl mx-auto px-4 md:px-6 py-12 flex flex-col md:flex-row gap-8">
+        
+        <!-- Sidebar Filters -->
+        <aside class="w-full md:w-1/4 space-y-6 shrink-0">
+            <div class="bg-white p-5 rounded-xl border border-neutral-200 shadow-sm space-y-6">
+                <div class="flex justify-between items-center border-b border-neutral-100 pb-3">
+                    <h2 class="font-black uppercase text-xs tracking-wider text-neutral-800 flex items-center"><i class="fas fa-sliders-h mr-2 text-amber-500"></i> Filter Products</h2>
+                    <button class="text-[10px] font-bold uppercase text-neutral-400 hover:text-amber-500 transition">Reset Filter</button>
+                </div>
+
+                <!-- Categories Checkboxes/Lists -->
+                <div class="space-y-2">
+                    <h3 class="font-black text-[11px] uppercase tracking-wide text-neutral-800">Categories</h3>
+                    <div class="space-y-1.5 text-xs text-neutral-600 font-medium">
+                        <label class="flex justify-between items-center cursor-pointer hover:text-neutral-900"><span class="flex items-center"><input type="checkbox" class="mr-2 accent-amber-500"> Lower</span> <span class="text-neutral-400 text-[10px]">(25)</span></label>
+                        <label class="flex justify-between items-center cursor-pointer hover:text-neutral-900"><span class="flex items-center"><input type="checkbox" class="mr-2 accent-amber-500"> Track Pant</span> <span class="text-neutral-400 text-[10px]">(25)</span></label>
+                        <label class="flex justify-between items-center cursor-pointer hover:text-neutral-900"><span class="flex items-center"><input type="checkbox" class="mr-2 accent-amber-500"> T-Shirt</span> <span class="text-neutral-400 text-[10px]">(25)</span></label>
+                        <label class="flex justify-between items-center cursor-pointer hover:text-neutral-900"><span class="flex items-center"><input type="checkbox" class="mr-2 accent-amber-500"> Track Suit</span> <span class="text-neutral-400 text-[10px]">(25)</span></label>
+                        <label class="flex justify-between items-center cursor-pointer hover:text-neutral-900"><span class="flex items-center"><input type="checkbox" class="mr-2 accent-amber-500"> Shorts</span> <span class="text-neutral-400 text-[10px]">(12)</span></label>
+                        <label class="flex justify-between items-center cursor-pointer hover:text-neutral-900"><span class="flex items-center"><input type="checkbox" class="mr-2 accent-amber-500"> Hoodie</span> <span class="text-neutral-400 text-[10px]">(10)</span></label>
+                    </div>
+                </div>
+
+                <!-- Size Filters -->
+                <div class="space-y-2 border-t border-neutral-100 pt-4">
+                    <h3 class="font-black text-[11px] uppercase tracking-wide text-neutral-800">Size</h3>
+                    <div class="grid grid-cols-2 gap-2 text-xs text-neutral-600 font-medium">
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> S</label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> M</label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> L</label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> XL</label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> XXL</label>
+                    </div>
+                </div>
+
+                <!-- Color Options -->
+                <div class="space-y-2 border-t border-neutral-100 pt-4">
+                    <h3 class="font-black text-[11px] uppercase tracking-wide text-neutral-800">Color</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="w-5 h-5 rounded-full bg-black ring-2 ring-offset-2 ring-amber-400 cursor-pointer"></button>
+                        <button class="w-5 h-5 rounded-full bg-blue-800 cursor-pointer"></button>
+                        <button class="w-5 h-5 rounded-full bg-zinc-400 cursor-pointer"></button>
+                        <button class="w-5 h-5 rounded-full bg-red-600 cursor-pointer"></button>
+                        <button class="w-5 h-5 rounded-full bg-emerald-700 cursor-pointer"></button>
+                        <button class="w-5 h-5 rounded-full bg-amber-500 cursor-pointer"></button>
+                    </div>
+                </div>
+
+                <!-- Fabric Types -->
+                <div class="space-y-2 border-t border-neutral-100 pt-4">
+                    <h3 class="font-black text-[11px] uppercase tracking-wide text-neutral-800">Fabric</h3>
+                    <div class="space-y-1.5 text-xs text-neutral-600 font-medium">
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> Lycra</label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> Polyester</label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> Cotton</label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> Dry Fit</label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" class="mr-2 accent-amber-500"> Fleece</label>
+                    </div>
+                </div>
+
+                <!-- Price Slider Filter -->
+                <div class="space-y-3 border-t border-neutral-100 pt-4">
+                    <h3 class="font-black text-[11px] uppercase tracking-wide text-neutral-800">Price Range</h3>
+                    <input type="range" min="200" max="800" value="500" class="w-full accent-amber-400 bg-neutral-200 rounded-lg appearance-none h-1.5 cursor-pointer">
+                    <div class="flex justify-between items-center text-xs font-bold text-neutral-700">
+                        <span>₹200</span>
+                        <span>₹800</span>
+                    </div>
+                    <button class="w-full bg-black text-white text-[10px] font-black uppercase tracking-wider py-2.5 rounded shadow hover:bg-amber-400 hover:text-black transition">Filter</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Product Grid Area -->
+        <section class="w-full md:w-3/4 space-y-6">
+            
+            <!-- Sorting Control Strip -->
+            <div class="bg-white p-4 rounded-xl border border-neutral-200 shadow-sm flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+                <div class="text-neutral-500 font-medium">Showing 1–12 of 60 results</div>
+                <div>
+                    <select class="bg-neutral-50 border border-neutral-300 rounded font-bold uppercase tracking-wide text-neutral-700 p-2 outline-none focus:border-amber-400">
+                        <option>Default Sorting</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest Items</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Cards Matrix -->
+            <div class="grid grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Reusable Loop Item Structure -->
+                <!-- Item 1 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-200 shadow-sm relative group flex flex-col justify-between">
+                    <div class="absolute top-2 left-2 bg-amber-400 text-black text-[9px] font-black uppercase px-2 py-0.5 rounded shadow z-10">NEW</div>
+                    <div class="bg-neutral-50 aspect-[3/4] flex items-center justify-center p-4 text-neutral-400 group-hover:scale-105 transition duration-300">
+                        <i class="fas fa-male text-7xl"></i>
+                    </div>
+                    <div class="p-4 bg-white border-t border-neutral-100 space-y-1">
+                        <h4 class="font-black uppercase text-xs text-neutral-800 tracking-wide truncate">SJ Premium Lower</h4>
+                        <p class="text-[10px] font-bold text-neutral-400 uppercase">MOQ: 20 Pcs</p>
+                        <div class="text-xs font-black text-neutral-900 mt-1">₹255 - ₹320</div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-200 shadow-sm relative group flex flex-col justify-between">
+                    <div class="absolute top-2 left-2 bg-amber-400 text-black text-[9px] font-black uppercase px-2 py-0.5 rounded shadow z-10">NEW</div>
+                    <div class="bg-neutral-50 aspect-[3/4] flex items-center justify-center p-4 text-neutral-400 group-hover:scale-105 transition duration-300">
+                        <i class="fas fa-tshirt text-7xl"></i>
+                    </div>
+                    <div class="p-4 bg-white border-t border-neutral-100 space-y-1">
+                        <h4 class="font-black uppercase text-xs text-neutral-800 tracking-wide truncate">Dry Fit T-Shirt</h4>
+                        <p class="text-[10px] font-bold text-neutral-400 uppercase">MOQ: 20 Pcs</p>
+                        <div class="text-xs font-black text-neutral-900 mt-1">₹255 - ₹320</div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-200 shadow-sm relative group flex flex-col justify-between">
+                    <div class="absolute top-2 left-2 bg-amber-400 text-black text-[9px] font-black uppercase px-2 py-0.5 rounded shadow z-10">NEW</div>
+                    <div class="bg-neutral-50 aspect-[3/4] flex items-center justify-center p-4 text-neutral-400 group-hover:scale-105 transition duration-300">
+                        <i class="fas fa-user-astronaut text-7xl"></i>
+                    </div>
+                    <div class="p-4 bg-white border-t border-neutral-100 space-y-1">
+                        <h4 class="font-black uppercase text-xs text-neutral-800 tracking-wide truncate">Mens Track Suit</h4>
+                        <p class="text-[10px] font-bold text-neutral-400 uppercase">MOQ: 20 Pcs</p>
+                        <div class="text-xs font-black text-neutral-900 mt-1">₹255 - ₹320</div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-200 shadow-sm relative group flex flex-col justify-between">
+                    <div class="absolute top-2 left-2 bg-amber-400 text-black text-[9px] font-black uppercase px-2 py-0.5 rounded shadow z-10">NEW</div>
+                    <div class="bg-neutral-50 aspect-[3/4] flex items-center justify-center p-4 text-neutral-400 group-hover:scale-105 transition duration-300">
+                        <i class="fas fa-running text-7xl"></i>
+                    </div>
+                    <div class="p-4 bg-white border-t border-neutral-100 space-y-1">
+                        <h4 class="font-black uppercase text-xs text-neutral-800 tracking-wide truncate">SJ Track Pant</h4>
+                        <p class="text-[10px] font-bold text-neutral-400 uppercase">MOQ: 20 Pcs</p>
+                        <div class="text-xs font-black text-neutral-900 mt-1">₹255 - ₹320</div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-200 shadow-sm relative group flex flex-col justify-between">
+                    <div class="absolute top-2 left-2 bg-amber-400 text-black text-[9px] font-black uppercase px-2 py-0.5 rounded shadow z-10">NEW</div>
+                    <div class="bg-neutral-50 aspect-[3/4] flex items-center justify-center p-4 text-neutral-400 group-hover:scale-105 transition duration-300">
+                        <i class="fas fa-briefcase text-7xl"></i>
+                    </div>
+                    <div class="p-4 bg-white border-t border-neutral-100 space-y-1">
+                        <h4 class="font-black uppercase text-xs text-neutral-800 tracking-wide truncate">SJ Sports Shorts</h4>
+                        <p class="text-[10px] font-bold text-neutral-400 uppercase">MOQ: 20 Pcs</p>
+                        <div class="text-xs font-black text-neutral-900 mt-1">₹255 - ₹320</div>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-200 shadow-sm relative group flex flex-col justify-between">
+                    <div class="absolute top-2 left-2 bg-amber-400 text-black text-[9px] font-black uppercase px-2 py-0.5 rounded shadow z-10">NEW</div>
+                    <div class="bg-neutral-50 aspect-[3/4] flex items-center justify-center p-4 text-neutral-400 group-hover:scale-105 transition duration-300">
+                        <i class="fas fa-heading text-7xl"></i>
+                    </div>
+                    <div class="p-4 bg-white border-t border-neutral-100 space-y-1">
+                        <h4 class="font-black uppercase text-xs text-neutral-800 tracking-wide truncate">Premium Hoodie</h4>
+                        <p class="text-[10px] font-bold text-neutral-400 uppercase">MOQ: 20 Pcs</p>
+                        <div class="text-xs font-black text-neutral-900 mt-1">₹255 - ₹320</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination Container -->
+            <div class="flex justify-center items-center space-x-1.5 pt-6 text-xs font-bold uppercase">
+                <button class="w-8 h-8 rounded bg-black text-white flex items-center justify-center shadow-sm">1</button>
+                <button class="w-8 h-8 rounded bg-white border border-neutral-300 text-neutral-700 flex items-center justify-center hover:bg-amber-400 hover:text-black transition shadow-sm">2</button>
+                <button class="w-8 h-8 rounded bg-white border border-neutral-300 text-neutral-700 flex items-center justify-center hover:bg-amber-400 hover:text-black transition shadow-sm">3</button>
+                <button class="w-8 h-8 rounded bg-white border border-neutral-300 text-neutral-700 flex items-center justify-center hover:bg-amber-400 hover:text-black transition shadow-sm">4</button>
+                <span class="text-neutral-400 px-1">...</span>
+                <button class="w-8 h-8 rounded bg-white border border-neutral-300 text-neutral-700 flex items-center justify-center hover:bg-amber-400 hover:text-black transition shadow-sm"><i class="fas fa-chevron-right text-[10px]"></i></button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-neutral-400 py-12 px-6 border-t border-neutral-900">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 text-xs">
+            <div class="space-y-4">
+                <div class="text-xl font-black text-amber-400 tracking-wider uppercase">SJ SPORTS</div>
+                <p class="leading-relaxed">We are a leading Manufacturer & Wholesaler of premium quality athletic wear and active sportswear. Dealing in high durability lowers, dry-fit t-shirts, track suits, jackets, and hoodies.</p>
+                <div class="flex space-x-3 text-sm text-neutral-200">
+                    <a href="#" class="hover:text-amber-400"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-amber-400"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="hover:text-amber-400"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-amber-400"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="space-y-3">
+                <h4 class="text-sm font-black uppercase tracking-wider text-white">Quick Links</h4>
+                <ul class="space-y-2 font-medium">
+                    <li><a href="index.html" class="hover:text-amber-400 transition">Home</a></li>
+                    <li><a href="#" class="hover:text-amber-400 transition">About Us</a></li>
+                    <li><a href="products.html" class="hover:text-amber-400 transition">Our Catalog</a></li>
+                    <li><a href="#" class="hover:text-amber-400 transition">Manufacturing Unit</a></li>
+                    <li><a href="#" class="hover:text-amber-400 transition">Why Choose Us</a></li>
+                </ul>
+            </div>
+            <div class="space-y-3">
+                <h4 class="text-sm font-black uppercase tracking-wider text-white">Products</h4>
+                <ul class="space-y-2 font-medium">
+                    <li><a href="products.html" class="hover:text-amber-400 transition">Premium Lower</a></li>
+                    <li><a href="products.html" class="hover:text-amber-400 transition">Track Pants</a></li>
+                    <li><a href="products.html" class="hover:text-amber-400 transition">Dry Fit T-Shirts</a></li>
+                    <li><a href="products.html" class="hover:text-amber-400 transition">Athletic Track Suits</a></li>
+                    <li><a href="products.html" class="hover:text-amber-400 transition">Sports Shorts & Hoodies</a></li>
+                </ul>
+            </div>
+            <div class="space-y-3">
+                <h4 class="text-sm font-black uppercase tracking-wider text-white">Contact Us</h4>
+                <ul class="space-y-2.5 font-medium text-neutral-300">
+                    <li class="flex items-center space-x-2"><i class="fas fa-phone-alt text-amber-400"></i> <span>+91 98765 43210</span></li>
+                    <li class="flex items-center space-x-2"><i class="fas fa-phone-alt text-amber-400"></i> <span>+91 91234 56789</span></li>
+                    <li class="flex items-center space-x-2"><i class="fas fa-envelope text-amber-400"></i> <span class="lowercase">sjsportswear@gmail.com</span></li>
+                    <li class="flex items-center space-x-2"><i class="fas fa-globe text-amber-400"></i> <span class="lowercase">www.sjsportswear.com</span></li>
+                    <li class="flex items-start space-x-2"><i class="fas fa-map-marker-alt text-amber-400 mt-0.5"></i> <span>X-123, Industrial Area,<br>Delhi - 110041, India</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-10 pt-6 border-t border-neutral-900 text-center text-[10px] text-neutral-500 font-medium flex flex-col sm:flex-row justify-between items-center space-y-2 sm:space-y-0">
+            <div>&copy; 2026 SJ Sports. All Rights Reserved.</div>
+            <div class="flex space-x-4"><a href="#" class="hover:text-white">Privacy Policy</a><a href="#" class="hover:text-white">Terms & Conditions</a></div>
+        </div>
+    </footer>
+
+    <!-- Floating Whatsapp Widget -->
+    <a href="https://wa.me/919876543210" class="fixed bottom-6 left-6 bg-emerald-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-2xl shadow-2xl hover:bg-emerald-400 hover:scale-110 transition duration-300 z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
